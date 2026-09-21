@@ -46,7 +46,7 @@
     </section>
 
     <section class="section">
-      <div class="section-header"><h2>OpenAI</h2><span class="more text-muted">ARR $400亿+</span></div>
+      <div class="section-header"><h2>OpenAI</h2><span class="more text-muted">ARR ~$540亿+（年化营收 $400亿+）</span></div>
       <div class="card-grid" id="oaCards"></div>
     </section>
 
@@ -180,7 +180,7 @@
     { label: 'Q2 盈利', value: a.q2_operating_profit, sub: '首次单季盈利', mom: null, qoq: a.q2_profit_qoq, yoy: '首次转正', data_date: a.q2_operating_profit_data_date },
     { label: '收入结构', value: '企业 API 为主', sub: a.revenue_structure, mom: null, qoq: null, yoy: null, data_date: a.arr_time },
     { label: '二级市场估值', value: a.valuation_secondary, sub: '', mom: null, qoq: null, yoy: null, data_date: a.valuation_secondary_data_date },
-    { label: 'IPO 目标', value: a.ipo_target, sub: '', mom: null, qoq: null, yoy: null, data_date: a.arr_time }
+    { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time }
   ];
   var ag = document.getElementById('anthCards');
   aCards.forEach(function (c) {
@@ -195,7 +195,11 @@
     { label: 'Q2 亏损', value: o.q2_operating_loss, sub: 'Q1 亏损 $93亿', mom: null, qoq: o.q2_loss_qoq, yoy: '亏损持续扩大', data_date: o.q2_operating_loss_data_date },
     { label: '收入结构', value: 'C 端订阅 65%+', sub: o.revenue_structure, mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '烧钱比', value: o.burn_ratio, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
-    { label: '盈利预期', value: o.profit_estimate, sub: '2029-2030', mom: null, qoq: null, yoy: null, data_date: o.arr_time }
+    { label: '盈利预期', value: o.profit_estimate, sub: '2029-2030', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
+    { label: '年化营收', value: '$400亿+', sub: '上月媒体口径，环比+20%', mom: null, qoq: null, yoy: null, data_date: o.annualized_revenue_data_date },
+    { label: '新一轮融资估值', value: '$1.2-1.5万亿', sub: '投资方报价 / 公司要价（9/16报道）', mom: null, qoq: null, yoy: null, data_date: o.valuation_secondary_data_date },
+    { label: 'IPO 状态', value: o.ipo_target, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
+    { label: '新一代模型', value: 'GPT-6 Astra', sub: '9/3 发布，AGI 门槛', mom: null, qoq: null, yoy: null, data_date: '2026-09-03' }
   ];
   var og = document.getElementById('oaCards');
   oCards.forEach(function (c) {
@@ -248,6 +252,16 @@
     og2.innerHTML += '<div class="card card-hover"><div class="card-label">' + c.label + '</div>' +
       '<div class="card-value" style="font-size:1rem;">' + c.value + '</div></div>';
   });
+
+  // Astra 与融资动态备注（数据较新，作为补充说明）
+  var noteBox = document.createElement('div');
+  noteBox.className = 'source-note';
+  noteBox.style.marginTop = '1.2rem';
+  noteBox.innerHTML = '<strong>9 月动态：</strong>' +
+    'GPT-6 Astra 于 9/3 正式发布，奥特曼称"欢迎进入 AGI 时代"；' +
+    'Anthropic 已选定纳斯达克（目标 $2万亿 估值，10 月中旬路演，或成史上最大 IPO）；' +
+    'OpenAI 拟以 $1.2-1.5万亿 估值进行新一轮融资（已秘密递交 S-1 但 IPO 推迟）。';
+  document.querySelector('.source-note').appendChild(noteBox);
 
   SiteInit('business');
 })();

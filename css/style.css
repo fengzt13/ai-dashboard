@@ -191,6 +191,36 @@ nav.desktop::-webkit-scrollbar {
 .cross-links-mobile { display: none; padding-top: 0.5rem; margin-top: 0.3rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 0.3rem; }
 .cross-links-mobile .cross-link { font-size: 0.85rem; }
 
+/* 数据更新标注条（操作时间 + 主要数据截至日期） */
+.data-note-bar {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.4rem 1.25rem 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.data-note-title { font-weight: 600; color: var(--accent); white-space: nowrap; }
+.data-note-optime {
+  font-weight: 600;
+  color: var(--foreground);
+  background: var(--accent-bg);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-radius: 9999px;
+  padding: 0.12rem 0.6rem;
+  white-space: nowrap;
+}
+.data-note-item {
+  padding: 0.12rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+.data-note-item:hover { border-color: var(--accent); color: var(--foreground); }
+
 .theme-toggle {
   background: none;
   border: none;
@@ -406,6 +436,8 @@ main {
   color: var(--muted);
   margin-top: 0.3rem;
   line-height: 1.5;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .card .card-delta {

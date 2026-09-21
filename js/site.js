@@ -12,9 +12,20 @@
   var SITE = {
     name: 'AI 追踪',
     fullName: '广州番禺有趣打工仔小冯的 AI 追踪',
-    updated: '2026-08-26',
+    updated: '2026-09-21',
     tagline1: '广州番禺有趣打工仔小冯的',
-    tagline2: 'AI 追踪'
+    tagline2: 'AI 追踪',
+    // 数据更新标注（用户要求：注明"操作时间 + 主要数据截至日期"）
+    dataNote: {
+      operateTime: '2026-09-21',
+      items: [
+        { label: 'Token 调用量', date: '截至 2026-09-13' },
+        { label: 'Anthropic ARR', date: '截至 2026-07-31' },
+        { label: 'OpenAI ARR', date: '截至 2026-08（Q3 CFO口径）' },
+        { label: 'H100 租赁价', date: '截至 2026-08-30（Nebius 调价 10/1 生效）' },
+        { label: '算力期货', date: '10月5日挂牌（待 CFTC 批准）' }
+      ]
+    }
   };
 
   // 根据当前页面位置自动计算路径前缀
@@ -75,6 +86,13 @@
         </div>
       </div>
       <div class="cross-bar"><span class="cross-links-label">友情链接</span>${crossLinksHtml}</div>
+      <div class="data-note-bar">
+        <span class="data-note-title">数据更新：</span>
+        <span class="data-note-optime">操作时间 ${SITE.dataNote.operateTime}</span>
+        ${SITE.dataNote.items.map(function (it) {
+          return `<span class="data-note-item">${it.label} ${it.date}</span>`;
+        }).join('')}
+      </div>
       <div class="mobile-nav" id="mobileNav">
         ${NAV_ITEMS.map(function (item) {
           var active = item.key === activeKey ? ' active' : '';
