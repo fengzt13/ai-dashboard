@@ -180,7 +180,10 @@
     { label: 'Q2 盈利', value: a.q2_operating_profit, sub: '首次单季盈利', mom: null, qoq: a.q2_profit_qoq, yoy: '首次转正', data_date: a.q2_operating_profit_data_date },
     { label: '收入结构', value: '企业 API 为主', sub: a.revenue_structure, mom: null, qoq: null, yoy: null, data_date: a.arr_time },
     { label: '二级市场估值', value: a.valuation_secondary, sub: '', mom: null, qoq: null, yoy: null, data_date: a.valuation_secondary_data_date },
-    { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time }
+    { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time },
+    { label: 'S-1 披露（2025）', value: a.s1_revenue_2025, sub: a.s1_net_loss_2025, mom: null, qoq: null, yoy: null, data_date: a.s1_revenue_data_date },
+    { label: '算力承诺（S-1）', value: a.s1_compute_commitment, sub: a.s1_compute_data_date, mom: null, qoq: null, yoy: null, data_date: a.s1_compute_data_date },
+    { label: 'S-1 状态', value: 'S-1 已递交', sub: a.s1_filed, mom: null, qoq: null, yoy: null, data_date: '2026-09-28' }
   ];
   var ag = document.getElementById('anthCards');
   aCards.forEach(function (c) {
@@ -197,7 +200,7 @@
     { label: '烧钱比', value: o.burn_ratio, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '盈利预期', value: o.profit_estimate, sub: '2029-2030', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '年化营收', value: '$400亿+', sub: '上月媒体口径，环比+20%', mom: null, qoq: null, yoy: null, data_date: o.annualized_revenue_data_date },
-    { label: '新一轮融资估值', value: '$1.2-1.5万亿', sub: '投资方报价 / 公司要价（9/16报道）', mom: null, qoq: null, yoy: null, data_date: o.valuation_secondary_data_date },
+    { label: '新一轮融资估值', value: '投前 ~$1.4万亿', sub: '至少 $300亿，MGX 等中东财团参与，不设领投方（10/7 彭博）', mom: null, qoq: null, yoy: null, data_date: o.valuation_secondary_data_date },
     { label: 'IPO 状态', value: o.ipo_target, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '新一代模型', value: 'GPT-6 Astra', sub: '9/3 发布，AGI 门槛', mom: null, qoq: null, yoy: null, data_date: '2026-09-03' }
   ];
@@ -257,10 +260,11 @@
   var noteBox = document.createElement('div');
   noteBox.className = 'source-note';
   noteBox.style.marginTop = '1.2rem';
-  noteBox.innerHTML = '<strong>9 月动态：</strong>' +
+  noteBox.innerHTML = '<strong>9-10 月动态：</strong>' +
     'GPT-6 Astra 于 9/3 正式发布，奥特曼称"欢迎进入 AGI 时代"；' +
-    'Anthropic 已选定纳斯达克（目标 $2万亿 估值，10 月中旬路演，或成史上最大 IPO）；' +
-    'OpenAI 拟以 $1.2-1.5万亿 估值进行新一轮融资（已秘密递交 S-1 但 IPO 推迟）。';
+    'Anthropic S-1 招股书 9/28 被路透获取（261 页，其中 80 页风险披露）：2025 营收 $46亿（一年增超 10 倍）、净亏损 $420亿（含 $340亿可转换工具重估，剔除后经营亏损 $80亿）、算力承诺 $5,180亿，拟 11 月 9 日当周路演、感恩节前后挂牌，目标估值 $2万亿；New Constructs 仅估值 $1500亿，称"2026年最荒谬IPO"；' +
+    'OpenAI 拟投前 ~$1.4万亿 新一轮融资（至少 $300亿，MGX 等中东财团参与，10/7 彭博）；' +
+    '月之暗面（Kimi）拟港股 IPO，估值 ~$500亿，拟 2027 Q1 募资至多 $50亿；Kimi K3 9/30 首次进入 OpenAI Codex 企业付费结算体系。';
   document.querySelector('.source-note').appendChild(noteBox);
 
   SiteInit('business');

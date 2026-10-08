@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "算力供给：GPU 价格与算力基础设施",
-    "updated": "2026-09-21",
+    "updated": "2026-10-08",
     "source": "Silicon Data / CME / RunPod / CoreWeave 财报 / Nebius 调价通知 / 网易实测 / Data Center Watch / 摩根士丹利",
     "note": "GPU 价格基于美国市场公开报价；Silicon Data H100 Rental Index 为行业基准定价指数。"
   },
@@ -49,10 +49,10 @@
     { "company": "Nscale", "q2_revenue": ">$1亿", "backlog": "$510亿", "valuation": "目标$250亿", "data_date": "2026-Q2", "note": "拟9月 IPO" }
   ],
   "compute_futures": {
-    "status": "CME 算力期货 10月5日 NYMEX 挂牌（待 CFTC 批准），合约以 Silicon Data 基准指数现金结算",
-    "status_data_date": "2026-09-21",
+    "status": "CME 算力期货原定 10月5日 NYMEX 挂牌，CFTC 将审查延至 11月9日，挂牌延期；合约以 Silicon Data 基准指数现金结算",
+    "status_data_date": "2026-09-26",
     "contract": "H100 GPU 小时租赁费（730小时/月基准）+ B200 GPU 小时租赁费",
-    "significance": "算力从'长协定价'走向'全球金融定价'，类似1983年原油期货；Nodal Exchange、ICE 及国内交易所相继推进算力期货研究",
+    "significance": "算力从'长协定价'走向'全球金融定价'，类似1983年原油期货；监管担忧 GPU 租赁市场碎片化导致操纵风险（供应商不足），Nodal Exchange、ICE 及国内交易所相继推进算力期货研究",
     "h100_benchmark": "$2.68/GPU小时（Silicon Data 基准）",
     "b200_benchmark": "$5.66/GPU小时（Silicon Data 基准）"
   },
