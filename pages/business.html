@@ -41,12 +41,12 @@
 
     <!-- 四公司卡片 -->
     <section class="section">
-      <div class="section-header"><h2>Anthropic</h2><span class="more text-muted">ARR $650亿+</span></div>
+      <div class="section-header"><h2>Anthropic</h2><span class="more text-muted">ARR ~$670亿（Q3年化）</span></div>
       <div class="card-grid" id="anthCards"></div>
     </section>
 
     <section class="section">
-      <div class="section-header"><h2>OpenAI</h2><span class="more text-muted">ARR ~$540亿+（年化营收 $400亿+）</span></div>
+      <div class="section-header"><h2>OpenAI</h2><span class="more text-muted">年化营收 ~$500亿（净额法，10/8）</span></div>
       <div class="card-grid" id="oaCards"></div>
     </section>
 
@@ -176,8 +176,9 @@
   var a = D.anthropic;
   var aCards = [
     { label: '当前 ARR', value: a.arr_now, sub: a.arr_time, mom: a.arr_mom, qoq: a.arr_qoq, yoy: a.arr_yoy, data_date: a.arr_time },
-    { label: 'Q2 2026 营收', value: a.q2_2026_revenue, sub: '同比 ~14 倍', mom: null, qoq: a.q2_revenue_qoq, yoy: a.q2_yoy, data_date: a.q2_2026_revenue_data_date },
-    { label: 'Q2 盈利', value: a.q2_operating_profit, sub: '首次单季盈利', mom: null, qoq: a.q2_profit_qoq, yoy: '首次转正', data_date: a.q2_operating_profit_data_date },
+    { label: 'Q3 2026 营收', value: a.q3_2026_revenue, sub: '环比 +45%（Q2 $115亿）', mom: null, qoq: a.q3_revenue_qoq, yoy: a.q3_yoy, data_date: a.q3_2026_revenue_data_date },
+    { label: 'Q3 盈利', value: a.q3_operating_profit, sub: '经调整盈亏平衡', mom: null, qoq: null, yoy: null, data_date: a.q3_operating_profit_data_date },
+    { label: '增速放缓', value: 'Q1→Q2 +147%→Q2→Q3 +45%', sub: a.q3_growth_slow, mom: null, qoq: null, yoy: null, data_date: a.q3_2026_revenue_data_date },
     { label: '收入结构', value: '企业 API 为主', sub: a.revenue_structure, mom: null, qoq: null, yoy: null, data_date: a.arr_time },
     { label: '二级市场估值', value: a.valuation_secondary, sub: '', mom: null, qoq: null, yoy: null, data_date: a.valuation_secondary_data_date },
     { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time },
@@ -199,7 +200,9 @@
     { label: '收入结构', value: 'C 端订阅 65%+', sub: o.revenue_structure, mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '烧钱比', value: o.burn_ratio, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '盈利预期', value: o.profit_estimate, sub: '2029-2030', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
-    { label: '年化营收', value: '$400亿+', sub: '上月媒体口径，环比+20%', mom: null, qoq: null, yoy: null, data_date: o.annualized_revenue_data_date },
+    { label: '年化营收', value: '~$500亿', sub: '净额法（CNBC 10/8），另有 $700亿含云分成口径', mom: null, qoq: null, yoy: null, data_date: o.annualized_revenue_data_date },
+    { label: 'ChatGPT 周活', value: o.chatgpt_weekly_act, sub: '周活', mom: null, qoq: null, yoy: null, data_date: o.chatgpt_weekly_act_data_date },
+    { label: '广告业务', value: o.ads_revenue, sub: '', mom: null, qoq: null, yoy: null, data_date: o.annualized_revenue_data_date },
     { label: '新一轮融资估值', value: '投前 ~$1.4万亿', sub: '至少 $300亿，MGX 等中东财团参与，不设领投方（10/7 彭博）', mom: null, qoq: null, yoy: null, data_date: o.valuation_secondary_data_date },
     { label: 'IPO 状态', value: o.ipo_target, sub: '', mom: null, qoq: null, yoy: null, data_date: o.arr_time },
     { label: '新一代模型', value: 'GPT-6 Astra', sub: '9/3 发布，AGI 门槛', mom: null, qoq: null, yoy: null, data_date: '2026-09-03' }
@@ -262,9 +265,10 @@
   noteBox.style.marginTop = '1.2rem';
   noteBox.innerHTML = '<strong>9-10 月动态：</strong>' +
     'GPT-6 Astra 于 9/3 正式发布，奥特曼称"欢迎进入 AGI 时代"；' +
-    'Anthropic S-1 招股书 9/28 被路透获取（261 页，其中 80 页风险披露）：2025 营收 $46亿（一年增超 10 倍）、净亏损 $420亿（含 $340亿可转换工具重估，剔除后经营亏损 $80亿）、算力承诺 $5,180亿，拟 11 月 9 日当周路演、感恩节前后挂牌，目标估值 $2万亿；New Constructs 仅估值 $1500亿，称"2026年最荒谬IPO"；' +
-    'OpenAI 拟投前 ~$1.4万亿 新一轮融资（至少 $300亿，MGX 等中东财团参与，10/7 彭博）；' +
-    '月之暗面（Kimi）拟港股 IPO，估值 ~$500亿，拟 2027 Q1 募资至多 $50亿；Kimi K3 9/30 首次进入 OpenAI Codex 企业付费结算体系。';
+    'Anthropic Q3（10/14 投资者日）：营收 $168亿（+45% QoQ）、ARR ~$670亿、经调整盈利、增速骤降（月复合 32%→2%），IPO 估值讨论下修至 ~$1.5万亿（原 $2万亿，打七五折），11月初路演、年底前挂牌；' +
+    'OpenAI（10/8 CNBC）：年化营收 ~$500亿（净额法），另有 $700亿含云分成口径并列；ChatGPT 周活突破 12亿，广告年化 $10亿；' +
+    'CoreWeave 债务危机：$150亿→$520亿，无担保债收益率近 15%，信贷市场预测 5 年违约概率 63%；' +
+    '月之暗面（Kimi）拟港股 IPO，估值 ~$500亿，拟 2027 Q1 募资至多 $50亿；杨植麟与循环智能和解谈判涉 7 亿美元；Kimi K3 9/30 首次进入 OpenAI Codex 企业付费结算体系。';
   document.querySelector('.source-note').appendChild(noteBox);
 
   SiteInit('business');

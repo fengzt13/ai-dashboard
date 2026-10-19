@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "看空观察：全球 AI 看空观点库",
-    "updated": "2026-09-07",
+    "updated": "2026-10-16",
     "source": "公开报道 / 访谈 / 研报 / 社交媒体",
     "note": "收录国内外知名人士与机构对 AI 行业的明确看空言论，按六大逻辑分类，持续追踪验证状态。每月随数据更新。观点仅代表发言者立场，不构成投资建议。"
   },
@@ -285,6 +285,48 @@
       "status": "partial",
       "status_note": "Anthropic 盈利但利润率仍受云成本挤压，部分验证",
       "updated": "2026-08-31"
+    },
+    {
+      "id": "g020",
+      "person": "New Constructs",
+      "identity": "美国独立研究机构",
+      "region": "海外",
+      "categories": ["A"],
+      "title": "Anthropic 仅值 $1500亿，IPO 是「2026年最荒谬IPO」",
+      "detail": "New Constructs（10/6）对 Anthropic 目标估值 $2万亿提出强烈质疑，认为其真实价值仅 ~$1500亿，称其为 2026 年最荒谬的 IPO，需达到英伟达级利润的两倍才能支撑当前估值；投行当前合理区间亦下调至 $1.8-2万亿，投资者日讨论估值降至 ~$1.5万亿。",
+      "date": "2026-10-06",
+      "source": "New Constructs 报告 / 路透",
+      "status": "ongoing",
+      "status_note": "Anthropic 10/14 投资者日增速骤降（月复合 32%→2%）为看空提供数据支撑，估值讨论已下修",
+      "updated": "2026-10-16"
+    },
+    {
+      "id": "g021",
+      "person": "信贷市场信号",
+      "identity": "CoreWeave 债券市场（非单一发言者）",
+      "region": "海外",
+      "categories": ["C", "A"],
+      "title": "CoreWeave 债务危机：5 年违约概率 63%，AI 基建债务化被质疑",
+      "detail": "CoreWeave 股价单日 -15.46%、无担保债券收益率接近 15%，信贷市场预测 5 年违约概率 63%；债务从 $150亿膨胀至 $520亿，Q2 利息支出 $6.4亿。市场担忧 AI 基建高度债务化，一旦需求不及预期将引发连锁违约。马斯克回帖 'Yikes'。",
+      "date": "2026-10",
+      "source": "信贷市场 / 财报 / 彭博",
+      "status": "ongoing",
+      "status_note": "债务违约概率已达 63%，AI 基建债务化担忧持续升温，尚未触发系统性风险",
+      "updated": "2026-10-16"
+    },
+    {
+      "id": "g022",
+      "person": "美股 IPO 市场枯竭",
+      "identity": "美国 IPO 一级市场信号",
+      "region": "海外",
+      "categories": ["E", "A"],
+      "title": "美国 IPO 市场最冷季度：Oura 推迟、SB Energy 未路演、Holtec 撤回",
+      "detail": "Oura 推迟、SB Energy 未路演、Holtec 撤回、EG 推迟至 2027。FT 称 IPO 市场已枯竭，而 Anthropic 逆势冲刺 $2万亿 IPO，市场质疑其能否在脆弱的一级市场环境完成史上最大 IPO。",
+      "date": "2026-10",
+      "source": "金融时报（FT）",
+      "status": "pending",
+      "status_note": "Anthropic 11月初路演、年底前挂牌，能否顶住 IPO 市场枯竭验证中",
+      "updated": "2026-10-16"
     }
   ]
 }

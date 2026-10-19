@@ -1,23 +1,28 @@
 {
   "meta": {
     "title": "商业表现：AI 公司营收与盈利",
-    "updated": "2026-10-08",
+    "updated": "2026-10-16",
     "source": "Anthropic / OpenAI / xAI / Google 投资者披露 / 华尔街日报 / 彭博社 / 财报 / Anthropic S-1 招股书（9/28 路透获取）",
-    "note": "ARR = 年化营收运行率。非上市公司数据来自投资者披露和媒体报道，可能存在偏差。Gemini 未单独披露 ARR，以 Google Cloud AI 相关收入估算。OpenAI 年化营收 $400亿+ 与 ARR ~$540亿 为不同口径（年化营收 vs 季度末 ARR 运行率），并列展示并注明。Anthropic S-1 的 2025 全年营收 $46亿 为实际营收口径，与季度末 ARR 运行率不同，并列注明。"
+    "note": "ARR = 年化营收运行率。非上市公司数据来自投资者披露和媒体报道，可能存在偏差。Gemini 未单独披露 ARR，以 Google Cloud AI 相关收入估算。OpenAI 年化营收 ~$500亿（净额法）与 ARR 口径并列展示并注明；Anthropic S-1 的 2025 全年营收 $46亿 为实际营收口径，与季度末 ARR 运行率不同，并列注明。"
   },
   "anthropic": {
     "name": "Anthropic",
-    "arr_now": "$650亿+",
-    "arr_time": "2026-07底",
-    "arr_mom": "+18%（6月~$550亿→7月$650亿，估）",
-    "arr_qoq": "+242%（Q1末$190亿→Q2末$650亿）",
-    "arr_yoy": "+1500%（2025.07 ~$40亿→2026.07 $650亿）",
+    "arr_now": "~$670亿（Q3年化）",
+    "arr_time": "2026-Q3（10/14 投资者日）",
+    "arr_mom": "+2%（8-9月 ARR 月复合增速，Q1→Q2 曾达 +147%）",
+    "arr_qoq": "+3%（Q2末~$650亿→Q3末~$670亿，估）",
+    "arr_yoy": "+675%（2025.09 ~$70亿→2026.09 $670亿）",
+    "q3_2026_revenue": "$168亿",
+    "q3_2026_revenue_data_date": "2026-Q3（10/14 投资者日）",
     "q2_2026_revenue": "$115亿+",
     "q2_2026_revenue_data_date": "2026-Q2",
     "q1_2026_revenue": "$47.3亿",
     "q1_2026_revenue_data_date": "2026-Q1",
-    "q2_revenue_qoq": "+143%（vs Q1 $47.3亿）",
-    "q2_yoy": "~14倍（vs 2025Q2 $7.87亿）",
+    "q3_revenue_qoq": "+45%（vs Q2 $115亿）",
+    "q3_yoy": "~10倍（vs 2025Q3 ~$17亿）",
+    "q3_growth_slowdown": "Q1→Q2 环比 +147%，Q2→Q3 骤降至 +45%；ARR 月复合增速从 32% 降至 2%（OpenAI 反攻 + 自身封号 1140万）",
+    "q3_operating_profit": "Q3 经调整（剔除股权激励）实现盈利，经营现金流转正（GAAP 未明）",
+    "q3_operating_profit_data_date": "2026-Q3（10/14 投资者日）",
     "q2_operating_profit": "$5.59亿（首次单季盈利）",
     "q2_operating_profit_data_date": "2026-Q2",
     "q2_profit_qoq": "+1018%（Q1 +$0.5亿→Q2 +$5.59亿）",
@@ -26,13 +31,13 @@
     "s1_revenue_data_date": "2025 全年（S-1 披露）",
     "s1_net_loss_2025": "$420亿（含 $340亿可转换工具重估，剔除后经营亏损 $80亿，高于 2024 的 $30亿）",
     "s1_net_loss_data_date": "2025 全年（S-1 披露）",
-    "s1_compute_commitment": "$5,180亿",
+    "s1_compute_commitment": "$5,180亿（~80% 不可撤销）",
     "s1_compute_data_date": "S-1 披露（截至 2026-09-28）",
     "revenue_structure": "75-85% 企业级 API",
-    "valuation_secondary": "~$2万亿（IPO目标估值）",
-    "valuation_secondary_data_date": "2026-10-07",
-    "ipo_target": "纳斯达克，11月9日当周启动路演，感恩节前后挂牌",
-    "ipo_note": "最高融资 $1000亿、目标估值 $2万亿，或超 SpaceX 成史上最大 IPO；New Constructs（10/6）仅估值 $1500亿，称其为'2026年最荒谬IPO'，需英伟达级利润两倍才能支撑",
+    "valuation_secondary": "~$1.5-2万亿（投资者日讨论下修至 ~$1.5万亿）",
+    "valuation_secondary_data_date": "2026-10-14",
+    "ipo_target": "纳斯达克，11月初启动路演，年底前挂牌",
+    "ipo_note": "最高融资 $1000亿、目标估值 $2万亿，或超 SpaceX 成史上最大 IPO；投资者日讨论估值降至 ~$1.5万亿（打七五折），投行合理区间 $1.8-2万亿；New Constructs（10/6）仅估值 $1500亿，称其'2026年最荒谬IPO'，需英伟达级利润两倍才能支撑；收入口径含水（含亚马逊/谷歌云渠道收入未剔平台分成）",
     "arr_timeline": [
       { "date": "2024", "arr": 3.86, "note": "$3.86亿（S-1 披露）" },
       { "date": "2025-01", "arr": 10, "note": "$10亿" },
@@ -44,7 +49,7 @@
       { "date": "2026-04", "arr": 300, "note": "$300亿（+58%）" },
       { "date": "2026-05", "arr": 470, "note": "$470亿" },
       { "date": "2026-07", "arr": 650, "note": "$650亿+" },
-      { "date": "2026-09", "arr": 1000, "note": "公司预期年底破 $1000亿（内部预期或达 $1200亿）" }
+      { "date": "2026-09", "arr": 670, "note": "~$670亿（Q3年化，增速放缓，月复合增速 32%→2%）" }
     ]
   },
   "openai": {
@@ -66,8 +71,11 @@
     "q1_operating_loss_data_date": "2026-Q1",
     "q2_loss_qoq": "+32%（亏损扩大，Q1 $93亿→Q2 $123亿）",
     "revenue_structure": "65%+ C 端订阅",
-    "annualized_revenue": "$400亿+（上月，媒体口径，环比+20%）",
-    "annualized_revenue_data_date": "2026-08",
+    "annualized_revenue": "~$500亿（净额法，CNBC 10/8）；另有 $700亿含云分成口径并列",
+    "annualized_revenue_data_date": "2026-09底（净额法）",
+    "chatgpt_weekly_act": "12亿（周活）",
+    "chatgpt_weekly_act_data_date": "2026-10",
+    "ads_revenue": "广告业务年化 $10亿（8月末），2026 年 $24亿目标或难达成，挖角谷歌/Meta 广告人才",
     "valuation_secondary": "投前 ~$1.4万亿（新一轮融资，规模至少 $300亿）",
     "valuation_secondary_data_date": "2026-10-07",
     "valuation_note": "不设领投方、固定估值报价，阿布扎比 MGX 等中东财团参与；2024.10 估值 $1570亿，两年升约 9 倍",
@@ -141,17 +149,17 @@
   },
   "comparison": {
     "dimensions": [
-      { "dim": "Q2 营收", "anthropic": "$115亿", "openai": "$67亿", "gemini": "未单独披露", "grok": "估算 ~$5亿/季" },
-      { "dim": "盈利状态", "anthropic": "单季盈利 $5.59亿", "openai": "单季亏损 $123亿", "gemini": "Google Cloud 整体盈利", "grok": "年亏损 $64亿" },
+      { "dim": "季度营收（最新）", "anthropic": "Q3 $168亿", "openai": "Q2 $67亿", "gemini": "未单独披露", "grok": "估算 ~$5亿/季" },
+      { "dim": "盈利状态", "anthropic": "Q3 经调整盈亏平衡（Q2 单季盈利 $5.59亿）", "openai": "单季亏损 $123亿", "gemini": "Google Cloud 整体盈利", "grok": "年亏损 $64亿" },
       { "dim": "收入来源", "anthropic": "企业 API (75-85%)", "openai": "C端订阅 (65%+)", "gemini": "搜索+云+订阅混合", "grok": "X 平台订阅绑定" },
       { "dim": "增长驱动", "anthropic": "Claude Code / Agent", "openai": "ChatGPT / 企业版", "gemini": "Gemini App 10亿月活", "grok": "X 平台流量" },
-      { "dim": "二级市场估值", "anthropic": "~$2万亿（IPO目标）", "openai": "投前 ~$1.4万亿（新一轮融资）", "gemini": "Alphabet ~$2.8万亿", "grok": "~$550亿" },
-      { "dim": "IPO进度", "anthropic": "纳斯达克，11月9日当周路演，感恩节前后挂牌", "openai": "已秘密递交 S-1，CEO 称当前非合适时机，推迟", "gemini": "母公司已上市", "grok": "未明确" },
+      { "dim": "二级市场估值", "anthropic": "~$1.5-2万亿（IPO目标讨论下修）", "openai": "投前 ~$1.4万亿（新一轮融资）", "gemini": "Alphabet ~$2.8万亿", "grok": "~$550亿" },
+      { "dim": "IPO进度", "anthropic": "纳斯达克，11月初路演，年底前挂牌", "openai": "已秘密递交 S-1，CEO 称当前非合适时机，推迟", "gemini": "母公司已上市", "grok": "未明确" },
       { "dim": "下一代模型", "anthropic": "Claude Opus 4.8", "openai": "Astra (GPT-6) 已9/3发布，奥特曼称'欢迎进入AGI时代'", "gemini": "Gemini 3.5 Pro", "grok": "Grok 4" }
     ]
   },
   "others": {
-    "coreweave": { "name": "CoreWeave", "metric": "Q2 营收 $25.8亿 / 在手订单 $1,040亿 / Q2净亏损$6.26亿" },
+    "coreweave": { "name": "CoreWeave", "metric": "债务危机：$150亿→$520亿，Q2利息$6.4亿，无担保债收益率近15%，信贷市场预测5年违约概率63%" },
     "nscale": { "name": "Nscale", "metric": "Q2 营收 >$1亿 / 在手订单 $510亿" },
     "openrouter": { "name": "OpenRouter", "metric": "被 Stripe 以$70亿+收购，2026年AI基建最大并购" }
   }

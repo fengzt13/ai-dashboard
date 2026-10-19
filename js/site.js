@@ -12,17 +12,17 @@
   var SITE = {
     name: 'AI 追踪',
     fullName: '广州番禺有趣打工仔小冯的 AI 追踪',
-    updated: '2026-10-08',
+    updated: '2026-10-16',
     tagline1: '广州番禺有趣打工仔小冯的',
     tagline2: 'AI 追踪',
     // 数据更新标注（用户要求：注明"操作时间 + 主要数据截至日期"）
     dataNote: {
-      operateTime: '2026-10-08',
+      operateTime: '2026-10-16',
       items: [
-        { label: 'Token 调用量', date: '截至 2026-10-04' },
-        { label: 'Anthropic ARR', date: '截至 2026-07-31；S-1 为 2025 全年口径' },
-        { label: 'OpenAI ARR', date: '截至 2026-08（Q3 CFO口径）；融资估值截至 10/07' },
-        { label: 'H100 租赁价', date: '截至 2026-08-30（Nebius 调价 10/1 已生效）' },
+        { label: 'Token 调用量', date: '截至 2026-10-11（全球 172万亿，周+3.61%）' },
+        { label: 'Anthropic ARR', date: '截至 2026-Q3（$168亿/+45%）；估值下修至 ~$1.5-2万亿' },
+        { label: 'OpenAI ARR', date: '截至 2026-09底（年化 ~$500亿，净额法；含云 $700亿）' },
+        { label: 'H100 租赁价', date: '截至 2026-09（Silicon Data $2.63，月度史首次回落）' },
         { label: '算力期货', date: 'CFTC 审查延至 11/9，挂牌延期' }
       ]
     }

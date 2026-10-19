@@ -1,27 +1,27 @@
 {
   "meta": {
     "title": "数据总览：全球 AI 使用与覆盖率追踪",
-    "updated": "2026-10-08",
+    "updated": "2026-10-16",
     "framework": "6 层自上而下分析链路",
     "framework_desc": "需求与采用 → 产出与消耗 → 成本与定价 → 算力供给 → 商业表现 → 宏观格局"
   },
   "key_metrics": [
-    { "label": "全球周 Token 调用量", "value": "166万亿", "sub": "环比 +13.7%（截至10/4）", "data_date": "2026-10-04", "mom": "+13.7%", "qoq": "+127%", "yoy": "+747%", "delta": "up", "page": "token" },
-    { "label": "Anthropic ARR", "value": "$650亿+", "sub": "S-1 外泄：2025营收$46亿、净亏$420亿；2万亿IPO推进", "data_date": "2026-07-31", "mom": "+18%", "qoq": "+242%", "yoy": "+1500%", "delta": "up", "page": "business" },
-    { "label": "OpenAI ARR", "value": "~$540亿", "sub": "拟投前~$1.4万亿融资（至少$300亿）", "data_date": "2026-10-07", "mom": "+35%", "qoq": "+116%", "yoy": "+350%", "delta": "up", "page": "business" },
-    { "label": "H100 租赁价（美国）", "value": "$2.68/h", "sub": "Silicon Data 基准；Nebius 10/1 调至 $4.50/h", "data_date": "2026-09-17", "mom": "+14%", "qoq": "+14%", "yoy": "+28%", "delta": "up", "page": "compute" },
-    { "label": "CoreWeave 在手订单", "value": "$1,040亿", "sub": "Q2 营收 +112%", "data_date": "2026-08-12", "mom": null, "qoq": null, "yoy": "+112%", "delta": "up", "page": "compute" },
+    { "label": "全球周 Token 调用量", "value": "172万亿", "sub": "环比 +3.6%（10/5-10/11）", "data_date": "2026-10-11", "mom": "+3.6%", "qoq": "+207%", "yoy": "+1050%", "delta": "up", "page": "token" },
+    { "label": "Anthropic ARR", "value": "~$670亿", "sub": "Q3营收$168亿(+45%)、增速降；IPO估值下修至~$1.5万亿", "data_date": "2026-10-14", "mom": "2%", "qoq": "+45%", "yoy": "+6755%", "delta": "up", "page": "business" },
+    { "label": "OpenAI 年化营收", "value": "~$500亿", "sub": "净额法(CNBC 10/8)；另有$700亿含云分成口径", "data_date": "2026-09底", "mom": null, "qoq": null, "yoy": "+350%", "delta": "up", "page": "business" },
+    { "label": "H100 租赁价（美国）", "value": "$2.63/h", "sub": "Silicon Data 基准；月度史首次回落", "data_date": "2026-09", "mom": "-1.9%", "qoq": "+7%", "yoy": "+25%", "delta": "down", "page": "compute" },
+    { "label": "CoreWeave 在手订单", "value": "$1,040亿", "sub": "但债务危机：5年违约概率63%", "data_date": "2026-10", "mom": null, "qoq": null, "yoy": "+112%", "delta": "up", "page": "compute" },
     { "label": "算力基建表外承诺", "value": "$3.1万亿", "sub": "未来 3-5 年支出锁定", "data_date": "2026-09-20", "mom": null, "qoq": "+15%", "yoy": "+55%", "delta": "up", "page": "cost" },
     { "label": "全球 AI 资本开支", "value": "$7,650亿", "sub": "2026 首次超油气", "data_date": "2026-08-26", "mom": null, "qoq": null, "yoy": "+50%", "delta": "up", "page": "macro" },
     { "label": "CME 算力期货", "value": "延期挂牌", "sub": "CFTC 审查延至 11/9", "data_date": "2026-09-26", "mom": null, "qoq": null, "yoy": "元年", "delta": "up", "page": "macro" }
   ],
   "conclusions": [
-    { "title": "AI 行业需求持续爆发，景气度处于历史峰值", "desc": "全球 Token 周调用量 166万亿（+13.7% WoW，截至10/4）再创新高，2 年增长超 12000 倍，中国连续 23 周超美国，Agent Token 消耗达人类 5.2 倍，行业需求侧未见放缓迹象。" },
-    { "title": "Token 单价进入下降通道，但头部模型开始涨价", "desc": "Silicon Data 支出指数停滞回落，开源低价竞争加剧；但 DeepSeek API 涨价最高 1100%，Nebius 二度上调 GPU 租金，行业进入「性价比+动态定价」新阶段。" },
-    { "title": "算力供给全面紧张，成本不降反升", "desc": "H100 基准价升至 $2.68/h（较低点 +58%）、Nebius 按需 H100 调至 $4.50/h（10/1 生效）；电力成为最大瓶颈；CME 算力期货挂牌延期（CFTC 审查延至 11/9），金融化进程推迟但方向未变。" },
-    { "title": "行业商业模型分化加速：企业 API 跑通盈利，C 端订阅仍烧钱", "desc": "Anthropic Q2 首次单季盈利 $5.59亿（企业 API）、S-1 披露 2025 全年营收 $46亿（一年增超10倍）但净亏 $420亿（含 $340亿重估）；OpenAI Q2 亏损 $123亿（C 端订阅）但拟投前 ~$1.4万亿融资；商业效率差距拉大。" },
-    { "title": "行业资本投入史无前例：$3.1万亿表外承诺锁定未来支出", "desc": "五大云厂商+英伟达+博通表外承诺超 $3.1万亿，约为年资本开支的 5 倍，短期不会收缩。" },
-    { "title": "头部公司进入 IPO/融资竞速", "desc": "Anthropic S-1 外泄（9/28 路透获取），拟 11月9日当周路演、感恩节前后挂牌，目标估值 $2万亿或成史上最大 IPO（New Constructs 质疑仅值 $1500亿）；OpenAI 拟投前 ~$1.4万亿新一轮融资（至少 $300亿，MGX 等中东财团参与）。" }
+    { "title": "AI 行业需求持续爆发，但头部公司增速开始分化", "desc": "全球 Token 周调用量 172万亿（+3.6% WoW，10/5-10/11）再创新高，中国连续 24 周超美国、周榜前五全为中国模型；但 Anthropic 增速骤降（月复合 32%→2%），需求侧与变现侧出现背离信号。" },
+    { "title": "Token 单价进入下降通道，头部模型开始涨价", "desc": "Silicon Data 支出指数停滞回落，开源低价竞争加剧；但 DeepSeek API 涨价最高 1100%，Nebius 二度上调 GPU 租金，行业进入「性价比+动态定价」新阶段。" },
+    { "title": "算力供给首次现松动：H100 基准价月度史首次回落", "desc": "H100 基准价从 $2.68 微降至 $2.63/h（9月，月度史首次回落），但 B200 现货 $5.69/h 续创新高，旧 GPU 成为增值资产；电力仍是最大瓶颈；CME 算力期货挂牌延期（CFTC 延至 11/9）。" },
+    { "title": "AI 基建债务化风险升温：CoreWeave 违约概率 63%", "desc": "CoreWeave 股价单日 -15.46%、无担保债收益率近 15%、信贷市场预测 5 年违约概率 63%，债务 $150亿→$520亿；Anthropic 等 IPO 逆势冲刺但美股 IPO 市场最冷季度。" },
+    { "title": "头部公司进入 IPO/融资竞速与估值下修", "desc": "Anthropic Q3 营收 $168亿、ARR ~$670亿但增速降，IPO 估值讨论下修至 ~$1.5万亿（原 $2万亿）；OpenAI 年化营收 ~$500亿（净额法）；月之暗面拟 2027 Q1 港股 IPO（估值 ~$500亿）。" },
+    { "title": "行业资本投入史无前例：$3.1万亿表外承诺锁定未来支出", "desc": "中国 2026 八大厂资本开支预计 ~$1.07万亿（华泰），全球 AI 资本开支 $7,650亿首超油气，短期不会收缩。" }
   ],
   "timeline": [
     { "date": "2025-01", "event": "Anthropic ARR $10亿，OpenAI ARR $20亿" },
@@ -45,7 +45,12 @@
     { "date": "2026-09-28", "event": "Anthropic S-1 招股书被路透获取：2025 营收 $46亿、净亏 $420亿、算力承诺 $5,180亿" },
     { "date": "2026-09-30", "event": "Kimi K3 经 Baseten 首次进入 OpenAI Codex 企业付费结算体系" },
     { "date": "2026-10-04", "event": "全球周 Token 166万亿（+13.7% WoW）创新高；中国连续 23 周居首；'太空兔'周榜登顶" },
-    { "date": "2026-10-07", "event": "OpenAI 拟投前 ~$1.4万亿新一轮融资，至少 $300亿，MGX 等中东财团参与" }
+    { "date": "2026-10-07", "event": "OpenAI 拟投前 ~$1.4万亿新一轮融资，至少 $300亿，MGX 等中东财团参与" },
+    { "date": "2026-10-08", "event": "OpenAI（CNBC）确认年化营收 ~$500亿（净额法）；另有 $700亿含云分成口径" },
+    { "date": "2026-10-11", "event": "全球周 Token 172万亿；中国连续 24 周超美国，周榜前五全为中国模型" },
+    { "date": "2026-10-12", "event": "里昂研报：9月中国模型占 token 用量 ~65%、支出仅 ~30%（对美折价 ~80%）" },
+    { "date": "2026-10-14", "event": "Anthropic 投资者日：Q3 营收 $168亿（+45%）、ARR ~$670亿、增速骤降，IPO 估值讨论下修至 ~$1.5万亿" },
+    { "date": "2026-10-15", "event": "阶跃星辰 Step 5 Preview 开源权重；CoreWeave 股价 -15.46%，债务违约概率 63%" }
   ],
   "sources": [
     "OpenRouter 公开数据 / Stripe 收购公告",
