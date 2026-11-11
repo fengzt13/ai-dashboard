@@ -91,8 +91,7 @@
 
   // 四公司 ARR 时间轴合并
   var an = D.anthropic.arr_timeline;
-  var oa = D.openai.arr_timeline;
-  var ge = D.gemini.arr_timeline;
+  var oa = D.openai.arr_timeline;  var ge = D.gemini.arr_timeline;
   var gr = D.grok.arr_timeline;
 
   // 取所有日期的并集，按时间排序
@@ -183,8 +182,9 @@
     { label: '二级市场估值', value: a.valuation_secondary, sub: '', mom: null, qoq: null, yoy: null, data_date: a.valuation_secondary_data_date },
     { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time },
     { label: 'S-1 披露（2025）', value: a.s1_revenue_2025, sub: a.s1_net_loss_2025, mom: null, qoq: null, yoy: null, data_date: a.s1_revenue_data_date },
-    { label: '算力承诺（S-1）', value: a.s1_compute_commitment, sub: a.s1_compute_data_date, mom: null, qoq: null, yoy: null, data_date: a.s1_compute_data_date },
-    { label: 'S-1 状态', value: 'S-1 已递交', sub: a.s1_filed, mom: null, qoq: null, yoy: null, data_date: '2026-09-28' }
+    { label: 'S-1 披露（H1 2026）', value: a.s1_h1_2026_revenue, sub: a.s1_q2_2026_operating_profit, mom: null, qoq: null, yoy: null, data_date: a.s1_h1_2026_data_date },
+    { label: '算力承诺（S-1）', value: a.s1_compute_commitment, sub: a.s1_compute_note, mom: null, qoq: null, yoy: null, data_date: a.s1_compute_data_date },
+    { label: 'S-1 状态', value: 'S-1 已正式递交', sub: a.s1_filed, mom: null, qoq: null, yoy: null, data_date: '2026-10-26' }
   ];
   var ag = document.getElementById('anthCards');
   aCards.forEach(function (c) {
@@ -263,11 +263,13 @@
   var noteBox = document.createElement('div');
   noteBox.className = 'source-note';
   noteBox.style.marginTop = '1.2rem';
-  noteBox.innerHTML = '<strong>9-10 月动态：</strong>' +
+  noteBox.innerHTML = '<strong>9-11 月动态：</strong>' +
     'GPT-6 Astra 于 9/3 正式发布，奥特曼称"欢迎进入 AGI 时代"；' +
-    'Anthropic Q3（10/14 投资者日）：营收 $168亿（+45% QoQ）、ARR ~$670亿、经调整盈利、增速骤降（月复合 32%→2%），IPO 估值讨论下修至 ~$1.5万亿（原 $2万亿，打七五折），11月初路演、年底前挂牌；' +
+    'Anthropic Q3（10/14 投资者日）：营收 $168亿（+45% QoQ）、ARR ~$670亿、经调整盈利、增速骤降（月复合 32%→2%），IPO 估值讨论下修至 ~$1.5万亿（原 $2万亿，打七五折）；' +
+    '10/26 Anthropic 正式递交 S-1（代码 ANT，335页）：H1 营收 $162.86亿（同比+13倍）、Q2 经营利润 $9.74亿（史上首次单季转正）、未来十年算力承诺 ~$6,370亿（此前 9/28 外泄版为 $5,180亿），11月中旬上市；' +
     'OpenAI（10/8 CNBC）：年化营收 ~$500亿（净额法），另有 $700亿含云分成口径并列；ChatGPT 周活突破 12亿，广告年化 $10亿；' +
-    'CoreWeave 债务危机：$150亿→$520亿，无担保债收益率近 15%，信贷市场预测 5 年违约概率 63%；' +
+    'OpenAI + Anthropic 合计 ARR ~$1,400亿（a16z，10/31；2024底 ~$50亿）；' +
+    'CoreWeave 债务危机加剧：10/13 无担保债收益率一度近 15%、CDS 利差破 1100bp、单周股价暴跌超 25%；' +
     '月之暗面（Kimi）拟港股 IPO，估值 ~$500亿，拟 2027 Q1 募资至多 $50亿；杨植麟与循环智能和解谈判涉 7 亿美元；Kimi K3 9/30 首次进入 OpenAI Codex 企业付费结算体系。';
   document.querySelector('.source-note').appendChild(noteBox);
 

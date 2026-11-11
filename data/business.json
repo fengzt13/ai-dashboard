@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "商业表现：AI 公司营收与盈利",
-    "updated": "2026-10-16",
-    "source": "Anthropic / OpenAI / xAI / Google 投资者披露 / 华尔街日报 / 彭博社 / 财报 / Anthropic S-1 招股书（9/28 路透获取）",
+    "updated": "2026-11-09",
+    "source": "Anthropic / OpenAI / xAI / Google 投资者披露 / 华尔街日报 / 彭博社 / 财报 / Anthropic S-1 招股书（10/26 正式递交）/ a16z（10/31）",
     "note": "ARR = 年化营收运行率。非上市公司数据来自投资者披露和媒体报道，可能存在偏差。Gemini 未单独披露 ARR，以 Google Cloud AI 相关收入估算。OpenAI 年化营收 ~$500亿（净额法）与 ARR 口径并列展示并注明；Anthropic S-1 的 2025 全年营收 $46亿 为实际营收口径，与季度末 ARR 运行率不同，并列注明。"
   },
   "anthropic": {
@@ -18,6 +18,8 @@
     "q2_2026_revenue_data_date": "2026-Q2",
     "q1_2026_revenue": "$47.3亿",
     "q1_2026_revenue_data_date": "2026-Q1",
+    "h1_2026_revenue": "$162.86亿（上半年，S-1 披露，同比+13倍）",
+    "h1_2026_revenue_data_date": "2026-H1（S-1 10/26 正式）",
     "q3_revenue_qoq": "+45%（vs Q2 $115亿）",
     "q3_yoy": "~10倍（vs 2025Q3 ~$17亿）",
     "q3_growth_slowdown": "Q1→Q2 环比 +147%，Q2→Q3 骤降至 +45%；ARR 月复合增速从 32% 降至 2%（OpenAI 反攻 + 自身封号 1140万）",
@@ -26,18 +28,23 @@
     "q2_operating_profit": "$5.59亿（首次单季盈利）",
     "q2_operating_profit_data_date": "2026-Q2",
     "q2_profit_qoq": "+1018%（Q1 +$0.5亿→Q2 +$5.59亿）",
-    "s1_filed": "S-1 已递交并于 9/28 被路透获取（261 页，其中 80 页风险披露）",
+    "s1_filed": "S-1 已正式递交（10/26，代码 ANT，招股书 335 页）；此前 9/28 外泄版（261 页）",
     "s1_revenue_2025": "$46亿（vs 2024 $3.86亿，一年增超 10 倍）",
     "s1_revenue_data_date": "2025 全年（S-1 披露）",
+    "s1_h1_2026_revenue": "H1 2026 $162.86亿（同比+13倍）",
+    "s1_h1_2026_data_date": "2026-H1（S-1 正式，10/26）",
+    "s1_q2_2026_operating_profit": "$9.74亿（Q2 2026，史上首次单季经营转正）",
+    "s1_q2_2026_operating_profit_data_date": "2026-Q2（S-1 正式）",
     "s1_net_loss_2025": "$420亿（含 $340亿可转换工具重估，剔除后经营亏损 $80亿，高于 2024 的 $30亿）",
     "s1_net_loss_data_date": "2025 全年（S-1 披露）",
-    "s1_compute_commitment": "$5,180亿（~80% 不可撤销）",
-    "s1_compute_data_date": "S-1 披露（截至 2026-09-28）",
+    "s1_compute_commitment": "~$6,370亿（未来十年，正式 S-1）",
+    "s1_compute_data_date": "S-1 正式披露（截至 2026-10-26）",
+    "s1_compute_note": "此前的 $5,180亿 为 9/28 外泄版口径；正式版承诺升级为向谷歌/亚马逊/博通/SpaceX 等七家 ~$6,370亿（约80%不可撤销）",
     "revenue_structure": "75-85% 企业级 API",
     "valuation_secondary": "~$1.5-2万亿（投资者日讨论下修至 ~$1.5万亿）",
     "valuation_secondary_data_date": "2026-10-14",
-    "ipo_target": "纳斯达克，11月初启动路演，年底前挂牌",
-    "ipo_note": "最高融资 $1000亿、目标估值 $2万亿，或超 SpaceX 成史上最大 IPO；投资者日讨论估值降至 ~$1.5万亿（打七五折），投行合理区间 $1.8-2万亿；New Constructs（10/6）仅估值 $1500亿，称其'2026年最荒谬IPO'，需英伟达级利润两倍才能支撑；收入口径含水（含亚马逊/谷歌云渠道收入未剔平台分成）",
+    "ipo_target": "纳斯达克，代码 ANT，11月中旬上市",
+    "ipo_note": "最高融资 $1000亿、目标估值 $2万亿，或超 SpaceX 成史上最大 IPO；投资者日讨论估值降至 ~$1.5万亿（打七五折），投行合理区间 $1.8-2万亿；New Constructs（10/6）仅估值 $1500亿，称其'2026年最荒谬IPO'，需英伟达级利润两倍才能支撑；收入口径含水（含亚马逊/谷歌云渠道收入未剔平台分成）。10/26 正式递交 S-1，11月初路演提前为 10月底递交，11月中旬上市",
     "arr_timeline": [
       { "date": "2024", "arr": 3.86, "note": "$3.86亿（S-1 披露）" },
       { "date": "2025-01", "arr": 10, "note": "$10亿" },
@@ -59,6 +66,8 @@
     "arr_mom": "+35%（Q2末$400亿→Q3末~$540亿，CFO全员会）",
     "arr_qoq": "+116%（Q1末$250亿→Q3末~$540亿）",
     "arr_yoy": "+350%（2025.07 $120亿→2026.08 ~$540亿）",
+    "combined_anthropic_arr": "OpenAI + Anthropic 合计 ARR ~$1,400亿（a16z，10/31；2024底 ~$50亿）",
+    "combined_anthropic_arr_data_date": "2026-Q3（a16z 10/31）",
     "q2_2026_revenue": "$67亿",
     "q2_2026_revenue_data_date": "2026-Q2",
     "q1_2026_revenue": "$57亿",
@@ -142,24 +151,24 @@
   "profit_comparison": {
     "desc": "Anthropic 与 OpenAI 季度利润对比（亿美元），正值=盈利，负值=亏损",
     "labels": ["2025-Q1", "2025-Q2", "2025-Q3", "2025-Q4", "2026-Q1", "2026-Q2"],
-    "anthropic": [-2.0, -1.5, -1.0, -0.5, 0.5, 5.59],
+    "anthropic": [-2.0, -1.5, -1.0, -0.5, 0.5, 9.74],
     "openai": [-5.0, -8.0, -10.0, -12.0, -9.3, -12.3],
-    "anthropic_notes": ["亏损收窄", "亏损收窄", "亏损收窄", "接近盈亏平衡", "首次微利", "首次显著盈利"],
+    "anthropic_notes": ["亏损收窄", "亏损收窄", "亏损收窄", "接近盈亏平衡", "首次微利", "Q2 正式披露 $9.74亿"],
     "openai_notes": ["亏损扩大", "亏损扩大", "亏损扩大", "亏损扩大", "亏损收窄", "亏损再次扩大"]
   },
   "comparison": {
     "dimensions": [
       { "dim": "季度营收（最新）", "anthropic": "Q3 $168亿", "openai": "Q2 $67亿", "gemini": "未单独披露", "grok": "估算 ~$5亿/季" },
-      { "dim": "盈利状态", "anthropic": "Q3 经调整盈亏平衡（Q2 单季盈利 $5.59亿）", "openai": "单季亏损 $123亿", "gemini": "Google Cloud 整体盈利", "grok": "年亏损 $64亿" },
-      { "dim": "收入来源", "anthropic": "企业 API (75-85%)", "openai": "C端订阅 (65%+)", "gemini": "搜索+云+订阅混合", "grok": "X 平台订阅绑定" },
+      { "dim": "盈利状态", "anthropic": "Q2 正式盈利 $9.74亿（S-1）；Q3 经调整盈亏平衡", "openai": "单季亏损 $123亿", "gemini": "Google Cloud 整体盈利", "grok": "年亏损 $64亿" },
+      { "dim": "收入来源", "anthropic": "企业 API (75-85%)", "openai": "C端订阅 (70%+)", "gemini": "搜索+云+订阅混合", "grok": "X 平台订阅绑定" },
       { "dim": "增长驱动", "anthropic": "Claude Code / Agent", "openai": "ChatGPT / 企业版", "gemini": "Gemini App 10亿月活", "grok": "X 平台流量" },
       { "dim": "二级市场估值", "anthropic": "~$1.5-2万亿（IPO目标讨论下修）", "openai": "投前 ~$1.4万亿（新一轮融资）", "gemini": "Alphabet ~$2.8万亿", "grok": "~$550亿" },
-      { "dim": "IPO进度", "anthropic": "纳斯达克，11月初路演，年底前挂牌", "openai": "已秘密递交 S-1，CEO 称当前非合适时机，推迟", "gemini": "母公司已上市", "grok": "未明确" },
+      { "dim": "IPO进度", "anthropic": "纳斯达克，11月中旬上市（10/26 正式递交）", "openai": "已秘密递交 S-1，CEO 称当前非合适时机，推迟", "gemini": "母公司已上市", "grok": "未明确" },
       { "dim": "下一代模型", "anthropic": "Claude Opus 4.8", "openai": "Astra (GPT-6) 已9/3发布，奥特曼称'欢迎进入AGI时代'", "gemini": "Gemini 3.5 Pro", "grok": "Grok 4" }
     ]
   },
   "others": {
-    "coreweave": { "name": "CoreWeave", "metric": "债务危机：$150亿→$520亿，Q2利息$6.4亿，无担保债收益率近15%，信贷市场预测5年违约概率63%" },
+    "coreweave": { "name": "CoreWeave", "metric": "债务危机加剧：CDS 利差破 1100bp、无担保债收益率一度近15%（10/13），单周股价暴跌超25%；债务 $150亿→$520亿" },
     "nscale": { "name": "Nscale", "metric": "Q2 营收 >$1亿 / 在手订单 $510亿" },
     "openrouter": { "name": "OpenRouter", "metric": "被 Stripe 以$70亿+收购，2026年AI基建最大并购" }
   }

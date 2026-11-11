@@ -1,19 +1,19 @@
 {
   "meta": {
     "title": "产出与消耗：Token 产出与模型生态",
-    "updated": "2026-10-16",
-    "source": "OpenRouter / a16z 联合报告 / 公开报道",
+    "updated": "2026-11-09",
+    "source": "OpenRouter / a16z 联合报告 / 每日经济新闻 / 公开报道",
     "note": "2024年1月~2025年数据为公开报告锚点；2026年数据来自 OpenRouter 周度公开数据。"
   },
   "key_metrics": {
-    "openrouter_weekly_now": ">172万亿",
-    "openrouter_weekly_now_data_date": "2026-10-11",
-    "openrouter_weekly_now_mom": "+3.61%（周环比 166→172万亿）",
-    "openrouter_weekly_now_qoq": "+207%（Q2均值~56 vs 10月中 172万亿，估）",
-    "openrouter_weekly_now_yoy": "+1047%（2025-09 ~15→2026.10 172万亿，估）",
+    "openrouter_weekly_now": ">188万亿",
+    "openrouter_weekly_now_data_date": "2026-10-25",
+    "openrouter_weekly_now_mom": "+14.63%（周环比 172→188万亿）",
+    "openrouter_weekly_now_qoq": "+236%（Q2均值~56 vs 10下旬 188万亿，估）",
+    "openrouter_weekly_now_yoy": "+1150%（2025-10 ~15→2026.10 188万亿，估）",
     "openrouter_weekly_2024": "~100亿",
     "openrouter_weekly_2024_data_date": "2024-01",
-    "growth_times": "16000倍",
+    "growth_times": "18800倍",
     "growth_times_data_date": "2024-01~2026-10",
     "annual_token_2026q1": ">1千万亿",
     "annual_token_2026q1_data_date": "2026-Q1",
@@ -43,21 +43,21 @@
       { "date": "2026-05", "weekly_tokens": 55.0, "note": "估算" },
       { "date": "2026-08", "weekly_tokens": 93.3, "note": "8月" },
       { "date": "2026-09", "weekly_tokens": 146.0, "note": "9月末（9/21-9/27）" },
-      { "date": "2026-10", "weekly_tokens": 172.0, "note": "最新，再创新高（10/5-10/11）" }
+      { "date": "2026-10", "weekly_tokens": 188.0, "note": "最新，再创新高（10/19-10/25）" }
     ]
   },
   "ecosystem": {
     "china": {
-      "weekly": "86.74万亿",
-      "models": ["DeepSeek V4.1 Flash（周榜居首，~41万亿）", "GLM-5.3 Flash", "小米 MiMo-V2.6-Flash", "阶跃星辰 Step 5 Preview（10/15 开源）", "腾讯 Hy4 preview"],
+      "weekly": "93.54万亿",
+      "models": ["DeepSeek V4.1-Flash-1017（周榜居首，33.6万亿）", "GLM-5.3 Flash", "DeepSeek V4.1", "小米 MiMo-V2.6-Flash", "阶跃星辰 Step 5 Preview（10/15 开源）"],
       "open_source": "旗舰级全量开源（GLM-5.3-Flash MIT协议开源；阶跃星辰 Step 5 Preview 10/15 开源）",
-      "trend": "连续 24 周超美国，周调用量 86.74 万亿（+50.96%），约为美国 4.6 倍"
+      "trend": "连续 26 周超美国，周调用量 93.54 万亿（+18.14%），约为美国 4.16 倍"
     },
     "us": {
-      "weekly": "18.97万亿",
+      "weekly": "22.47万亿",
       "models": ["GPT-5.6 Luna/Sol", "Claude", "Gemini"],
       "open_source": "有限开源（Codex Harness Apache 2.0）",
-      "trend": "周环比 +17.1% 反弹，但被中国拉开距离"
+      "trend": "周环比 +29.44% 大幅反弹，但仍被中国拉开距离"
     }
   },
   "open_source_share": {
@@ -72,7 +72,8 @@
       { "date": "2026-09-23", "event": "'太空兔' Space Bunny Alpha 匿名上线 OpenRouter，连续三天霸榜日调用量" },
       { "date": "2026-10-04", "event": "全球周调用量 166 万亿再创新高，'太空兔'周榜登顶（+179%）" },
       { "date": "2026-10-11", "event": "全球周调用量 172 万亿再创新高（+3.61%），Top5 全为中国模型，中国连续 24 周超美国" },
-      { "date": "2026-10-15", "event": "阶跃星辰 Step 5 Preview 开源（稀疏 MoE 600B/27B 激活，100万上下文）" }
+      { "date": "2026-10-15", "event": "阶跃星辰 Step 5 Preview 开源（稀疏 MoE 600B/27B 激活，100万上下文）" },
+      { "date": "2026-10-25", "event": "全球周调用量 188 万亿再创新高（+14.63%），Top5 全为中国模型，DeepSeek V4.1-Flash-1017 登顶（33.6万亿，+801%）；中国连续 26 周超美国（4.16 倍）" }
     ]
   }
 }
