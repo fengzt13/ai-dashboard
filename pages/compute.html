@@ -139,7 +139,12 @@
   document.getElementById('futures').innerHTML =
     '<p style="line-height:2;"><b style="color:var(--accent);">' + f.status + '</b></p>' +
     '<p style="line-height:2;color:var(--muted);margin-top:0.3rem;">合约：' + f.contract + '</p>' +
-    '<p style="line-height:2;color:var(--muted);margin-top:0.3rem;">意义：' + f.significance + '</p>';
+    '<p style="line-height:2;color:var(--muted);margin-top:0.3rem;">意义：' + f.significance + '</p>' +
+    (D.infrastructure && D.infrastructure.gpu_price_divergence
+      ? '<p style="line-height:2;color:var(--muted);margin-top:0.8rem;border-top:1px solid var(--border);padding-top:0.8rem;"><b style="color:var(--foreground);">11 月价格信号分歧：</b>' + D.infrastructure.gpu_price_divergence +
+        (D.infrastructure.spacex_gpu_price_cut ? '<br><b style="color:var(--foreground);">供给端降价：</b>' + D.infrastructure.spacex_gpu_price_cut : '') +
+        '<span style="display:block;margin-top:0.4rem;font-size:0.8rem;opacity:0.8;">数据截至 ' + (D.infrastructure.gpu_price_divergence_data_date || '—') + '</span></p>'
+      : '');
 
   // 基础设施
   var inf = D.infrastructure;
@@ -149,7 +154,7 @@
     { label: '全球 AIDC 投资', value: inf.global_investment, sub: '涌入', data_date: inf.global_investment_data_date },
     { label: 'HBM 趋势', value: inf.hbm_trend, sub: '', data_date: inf.hbm_trend_data_date },
     { label: '单机架芯片数', value: inf.chip_per_rack, sub: '', data_date: inf.chip_per_rack_data_date },
-    { label: '全球 AI 资本开支', value: inf.hyperscaler_capex_2026, sub: '首次超油气', data_date: inf.hyperscaler_capex_2026_data_date }
+    { label: '全球 AI 资本开支', value: inf.hyperscaler_capex_2026, sub: '高盛：六大云厂商', data_date: inf.hyperscaler_capex_2026_data_date }
   ];
   var ig = document.getElementById('infraCards');
   iCards.forEach(function (c) {

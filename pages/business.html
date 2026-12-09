@@ -177,10 +177,10 @@
     { label: '当前 ARR', value: a.arr_now, sub: a.arr_time, mom: a.arr_mom, qoq: a.arr_qoq, yoy: a.arr_yoy, data_date: a.arr_time },
     { label: 'Q3 2026 营收', value: a.q3_2026_revenue, sub: '环比 +45%（Q2 $115亿）', mom: null, qoq: a.q3_revenue_qoq, yoy: a.q3_yoy, data_date: a.q3_2026_revenue_data_date },
     { label: 'Q3 盈利', value: a.q3_operating_profit, sub: '经调整盈亏平衡', mom: null, qoq: null, yoy: null, data_date: a.q3_operating_profit_data_date },
-    { label: '增速放缓', value: 'Q1→Q2 +147%→Q2→Q3 +45%', sub: a.q3_growth_slow, mom: null, qoq: null, yoy: null, data_date: a.q3_2026_revenue_data_date },
+    { label: '增速放缓', value: 'Q1→Q2 +147% → Q2→Q3 +45%', sub: a.q3_growth_slowdown, mom: null, qoq: null, yoy: null, data_date: a.q3_2026_revenue_data_date },
     { label: '收入结构', value: '企业 API 为主', sub: a.revenue_structure, mom: null, qoq: null, yoy: null, data_date: a.arr_time },
-    { label: '二级市场估值', value: a.valuation_secondary, sub: '', mom: null, qoq: null, yoy: null, data_date: a.valuation_secondary_data_date },
-    { label: 'IPO 目标', value: a.ipo_target, sub: a.ipo_note || '', mom: null, qoq: null, yoy: null, data_date: a.arr_time },
+    { label: '上市结果', value: a.ipo_target, sub: a.ipo_result || '', mom: null, qoq: null, yoy: null, data_date: a.ipo_result_data_date },
+    { label: '上市后市值', value: '~$1.3万亿', sub: '首日收盘市值；完全稀释估值 ~$1.75万亿', mom: null, qoq: null, yoy: null, data_date: '2026-11-19' },
     { label: 'S-1 披露（2025）', value: a.s1_revenue_2025, sub: a.s1_net_loss_2025, mom: null, qoq: null, yoy: null, data_date: a.s1_revenue_data_date },
     { label: 'S-1 披露（H1 2026）', value: a.s1_h1_2026_revenue, sub: a.s1_q2_2026_operating_profit, mom: null, qoq: null, yoy: null, data_date: a.s1_h1_2026_data_date },
     { label: '算力承诺（S-1）', value: a.s1_compute_commitment, sub: a.s1_compute_note, mom: null, qoq: null, yoy: null, data_date: a.s1_compute_data_date },
@@ -195,6 +195,8 @@
   var o = D.openai;
   var oCards = [
     { label: '当前 ARR', value: o.arr_now, sub: o.arr_time, mom: o.arr_mom, qoq: o.arr_qoq, yoy: o.arr_yoy, data_date: o.arr_time },
+    { label: 'Q3 2026 营收', value: o.q3_2026_revenue, sub: '首破百亿；企业业务环比翻倍', mom: null, qoq: '+50%', yoy: '+245%', data_date: o.q3_2026_revenue_data_date },
+    { label: 'Q3 亏损', value: o.q3_operating_loss, sub: o.q3_margin, mom: null, qoq: null, yoy: null, data_date: o.q3_operating_loss_data_date },
     { label: 'Q2 2026 营收', value: o.q2_2026_revenue, sub: o.q2_qoq, mom: null, qoq: o.q2_revenue_yoy, yoy: null, data_date: o.q2_2026_revenue_data_date },
     { label: 'Q2 亏损', value: o.q2_operating_loss, sub: 'Q1 亏损 $93亿', mom: null, qoq: o.q2_loss_qoq, yoy: '亏损持续扩大', data_date: o.q2_operating_loss_data_date },
     { label: '收入结构', value: 'C 端订阅 65%+', sub: o.revenue_structure, mom: null, qoq: null, yoy: null, data_date: o.arr_time },
@@ -263,14 +265,12 @@
   var noteBox = document.createElement('div');
   noteBox.className = 'source-note';
   noteBox.style.marginTop = '1.2rem';
-  noteBox.innerHTML = '<strong>9-11 月动态：</strong>' +
-    'GPT-6 Astra 于 9/3 正式发布，奥特曼称"欢迎进入 AGI 时代"；' +
-    'Anthropic Q3（10/14 投资者日）：营收 $168亿（+45% QoQ）、ARR ~$670亿、经调整盈利、增速骤降（月复合 32%→2%），IPO 估值讨论下修至 ~$1.5万亿（原 $2万亿，打七五折）；' +
-    '10/26 Anthropic 正式递交 S-1（代码 ANT，335页）：H1 营收 $162.86亿（同比+13倍）、Q2 经营利润 $9.74亿（史上首次单季转正）、未来十年算力承诺 ~$6,370亿（此前 9/28 外泄版为 $5,180亿），11月中旬上市；' +
-    'OpenAI（10/8 CNBC）：年化营收 ~$500亿（净额法），另有 $700亿含云分成口径并列；ChatGPT 周活突破 12亿，广告年化 $10亿；' +
-    'OpenAI + Anthropic 合计 ARR ~$1,400亿（a16z，10/31；2024底 ~$50亿）；' +
-    'CoreWeave 债务危机加剧：10/13 无担保债收益率一度近 15%、CDS 利差破 1100bp、单周股价暴跌超 25%；' +
-    '月之暗面（Kimi）拟港股 IPO，估值 ~$500亿，拟 2027 Q1 募资至多 $50亿；杨植麟与循环智能和解谈判涉 7 亿美元；Kimi K3 9/30 首次进入 OpenAI Codex 企业付费结算体系。';
+  noteBox.innerHTML = '<strong>11 月动态：</strong>' +
+    'Anthropic 11/19 纳斯达克上市（代码 ANT）：发行价 $83（高于 70-78 区间上限 6.4%），发行 9.8 亿股（原定 8.25 亿），叠加七家科技巨头 $260亿 同步私募，总募资突破 $940亿（基础发行约 $813亿），刷新全球最大 IPO 纪录；首日收 $97.17（+17.07%），盘中最高 $115.1、市值一度站上 $2万亿，收盘市值逼近 $1.3万亿、完全稀释估值 ~$1.75万亿；上市次日盘前跌超 7%、连跌三个交易日；' +
+    'OpenAI（11/10 投资人电话会，WSJ/彭博）：Q3 营收首破 $100亿（环比约 +50%）、企业业务环比翻倍，调整后营业亏损扩至 $109亿（剔除约 $26亿股权激励），营业利润率从 Q2 -150% 改善到 -109%；IPO 推迟至 2027，计划私募融资 $150亿；' +
+    'CoreWeave（11/25-26）：股价 $42.57（较 52 周高回撤 69%），五年期 CDS 盘中创纪录 1,534bp、2031 债收益率 17.91%，在手订单 $1,325亿但债务 $520亿，前 9 个月经营利润仅 1,400 万美元却付利息 20.22 亿；' +
+    'OpenRouter：2026 年付费 Token 用量达年初 44 倍，用户总支出仅 7.6 倍，10 月以来支出基本停滞；' +
+    '历史参照：Anthropic Q3（10/14）营收 $168亿（+45% QoQ）、ARR ~$670亿、增速骤降（月复合 32%→2%）；10/26 递交 S-1，H1 营收 $162.86亿（+13倍）、Q2 经营利润 $9.74亿首次单季转正、十年算力承诺 ~$6,370亿。';
   document.querySelector('.source-note').appendChild(noteBox);
 
   SiteInit('business');
